@@ -1,0 +1,27 @@
+[project]
+name = "aurora-vault"
+version = "2.1.0"
+description = "Universal RAG engine"
+authors = [
+    { name = "Md Tareq Shah Alam", email = "tareqshah.027@gmail.com" }
+]
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.8"
+
+dependencies = [
+    "numpy",
+    "rich",
+    "requests",
+    "sentence-transformers"
+]
+
+urls = { Homepage = "https://www.linkedin.com/in/md-tareq-shah-alam/" }
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["aurora_vault*"]
